@@ -1,5 +1,7 @@
-DerivedData/*
+DerivedData/
 .DS_Store
+.vs/
+
 # Prerequisites
 *.d
 
