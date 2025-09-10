@@ -1,6 +1,7 @@
 DerivedData/
 .DS_Store
 .vs/
+xcuserdata/
 
 # Prerequisites
 *.d
