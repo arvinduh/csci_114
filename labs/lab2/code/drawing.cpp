@@ -47,7 +47,7 @@ std::vector<Point> plotLine(Point start, Point end)
 ColorImage::ColorImage() {} ;
 
 //We give the init function for the ColorImage
-void ColorImage::init(uint32_t xdim, uint32_t ydim)
+void ColorImage::init(uint32_t xdim, uint32_t ydim, ColorPixel background)
 {
     data.resize(ydim);
     for(size_t i = 0; i < ydim; i++)

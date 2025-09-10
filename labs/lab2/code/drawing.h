@@ -18,7 +18,7 @@ struct Line {
 class ColorImage {
     public:
         ColorImage();
-        void init(uint32_t xdim, uint32_t ydim);
+        void init(uint32_t xdim, uint32_t ydim, ColorPixel background);
         void setPixel(ColorPixel p, uint32_t x, uint32_t y);
         void render(std::string filename);
             
