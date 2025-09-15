@@ -54,6 +54,8 @@ void ColorImage::init(uint32_t xdim, uint32_t ydim, ColorPixel background)
     {
         data[i].resize(xdim);
     }
+	//To do: set the background color
+	
 }
 
 //And the render() implementation
