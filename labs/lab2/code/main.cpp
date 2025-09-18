@@ -5,19 +5,30 @@
 //  Created by Andrew Goodney on 1/26/25.
 //
 
-#include <iostream>
+#pragma once
 #include "bmplib.h"
 #include "drawing.h"
+#include <iostream>
 
-int main(int argc, const char * argv[]) {
-    //use the structs/classes you defined in drawing.h to implement the program in this file
-    //1: instantiate a Drawing object
-    
-    //2: Call parse with the filename (you can hard code the filename for now)
-    
-    //3: Call draw
-    
-    //4: Call write with a filename (can be hard coded, but it needs to be different from the input file name!
-    
-    //done!
+int main(int argc, const char *argv[]) {
+  // Check for 1 or 2 arguments (input file required, output file optional)
+  if (argc < 2 || argc > 3) {
+    std::cerr << "Usage: ./lab2 <input_file> [output_file]" << std::endl;
+    return 1;
+  }
+
+  // Set default output filename or use provided one
+  std::string outputFile = (argc == 3) ? argv[2] : "output.bmp";
+
+  Drawing drawing;
+
+  if (!drawing.parse(argv[1])) {
+    std::cerr << "Error: Failed to parse input file." << std::endl;
+    return 1;
+  }
+
+  drawing.draw();
+  drawing.write(outputFile);
+
+  return 0;
 }

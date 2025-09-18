@@ -1,0 +1,42 @@
+# Require CMAKE 3.20 or higher
+cmake_minimum_required(VERSION 3.20)
+
+# Project name
+project(csci114_fa2025)
+
+# Build for C++20 if we can
+set(CMAKE_CXX_STANDARD 20)
+
+# Turn on any compiler-specific flags
+if (WIN32)
+	# set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} /WX")
+else()
+	# set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Werror")
+	if ("$ENV{RELEASE}" STREQUAL "ON")
+		set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O2")
+	endif()
+
+	if ("$ENV{SANITIZE}" STREQUAL "ON")
+		set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fsanitize=address")
+	endif()
+	
+	if(APPLE)
+		set(CMAKE_XCODE_ATTRIBUTE_GCC_GENERATE_DEBUGGING_SYMBOLS[variant=Debug] "YES")
+		set(CMAKE_XCODE_ATTRIBUTE_GCC_GENERATE_DEBUGGING_SYMBOLS[variant=MinSizeRel] "NO")
+		set(CMAKE_XCODE_ATTRIBUTE_GCC_GENERATE_DEBUGGING_SYMBOLS[variant=RelWithDebInfo] "YES")
+		set(CMAKE_XCODE_ATTRIBUTE_GCC_GENERATE_DEBUGGING_SYMBOLS[variant=Release] "NO")
+	endif()
+endif()
+
+# Auto-discover and build lab subdirectories
+file(GLOB LAB_DIRS "labs/lab*")
+
+foreach(LAB_DIR ${LAB_DIRS})
+    get_filename_component(LAB_NAME ${LAB_DIR} NAME)
+    
+    # Check if the lab directory has a CMakeLists.txt file
+    if(EXISTS "${LAB_DIR}/CMakeLists.txt")
+        message(STATUS "Adding lab subdirectory: ${LAB_NAME}")
+        add_subdirectory(${LAB_DIR})
+    endif()
+endforeach()

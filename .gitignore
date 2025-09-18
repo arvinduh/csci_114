@@ -44,3 +44,6 @@ xcuserdata/
 
 # debug information files
 *.dwo
+
+# build
+build/
