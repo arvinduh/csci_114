@@ -40,3 +40,16 @@ foreach(LAB_DIR ${LAB_DIRS})
         add_subdirectory(${LAB_DIR})
     endif()
 endforeach()
+
+# Auto-discover and build assignment subdirectories
+file(GLOB ASSIGNMENT_DIRS "assignments/assignment*")
+
+foreach(ASSIGNMENT_DIR ${ASSIGNMENT_DIRS})
+    get_filename_component(ASSIGNMENT_NAME ${ASSIGNMENT_DIR} NAME)
+
+    # Check if the assignment directory has a CMakeLists.txt file
+    if(EXISTS "${ASSIGNMENT_DIR}/CMakeLists.txt")
+        message(STATUS "Adding assignment subdirectory: ${ASSIGNMENT_NAME}")
+        add_subdirectory(${ASSIGNMENT_DIR})
+    endif()
+endforeach()

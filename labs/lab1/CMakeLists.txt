@@ -1,4 +1,4 @@
-# CMakeLists.txt for lab0
+# CMakeLists.txt for lab1
 set(HEADER_FILES_L1
 	# None for this lab
 )

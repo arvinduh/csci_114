@@ -1,4 +1,4 @@
-# CMakeLists.txt for lab0
+# CMakeLists.txt for lab2
 set(HEADER_FILES_L2
 	code/bmplib.h
   code/drawing.h
