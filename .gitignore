@@ -47,3 +47,6 @@ xcuserdata/
 
 # build
 build/
+
+# vscode
+.vscode/
