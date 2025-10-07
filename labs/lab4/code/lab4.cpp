@@ -78,6 +78,7 @@ int main(int argc, const char *argv[]) {
   std::cout << "By reference:\n";
   listinc_ref(&vec);
   print_vec(vec);
+  std::cout << std::endl;
 
   return 0;
 }
