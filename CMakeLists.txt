@@ -4,9 +4,30 @@ cmake_minimum_required(VERSION 3.20)
 # Project name
 project(csci114_fa2025)
 
-# Build for C++20 if we can
+# Set C++ standard before fetching dependencies
 set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
 
+# Libraries --------------------------------------------------
+# FTXUI dependency
+include(FetchContent)
+FetchContent_Declare(
+  ftxui
+  GIT_REPOSITORY https://github.com/ArthurSonzogni/FTXUI.git
+  GIT_TAG        v6.1.9
+)
+FetchContent_MakeAvailable(ftxui)
+
+# Abseil dependency
+FetchContent_Declare(
+  abseil-cpp
+  GIT_REPOSITORY https://github.com/abseil/abseil-cpp.git
+  GIT_TAG        20250814.1
+)
+FetchContent_MakeAvailable(abseil-cpp)
+
+# Compiler settings ------------------------------------------
 # Turn on any compiler-specific flags
 if (WIN32)
 	# set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} /WX")

@@ -20,3 +20,6 @@ set(SOURCE_FILES_WORDLE
 )
 
 add_executable(a1_wordle ${SOURCE_FILES_WORDLE})
+
+# Link to libraries for Wordle
+target_link_libraries(a1_wordle PRIVATE absl::flags absl::flags_parse)
