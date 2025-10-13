@@ -6,6 +6,7 @@
 //
 
 #include <cmath>
+#include <cstdint>
 #include <fstream>
 #include <iostream>
 #include <sstream>
@@ -16,12 +17,12 @@ struct Point {
   double y;
 };
 
-double calculateArea(const Point &p1, const Point &p2, const Point &p3) {
+double calculateArea(const Point& p1, const Point& p2, const Point& p3) {
   return 0.5 * std::abs(p1.x * (p2.y - p3.y) + p2.x * (p3.y - p1.y) +
                         p3.x * (p1.y - p2.y));
 }
 
-int main(int argc, const char *argv[]) {
+int main(int argc, const char* argv[]) {
   std::string line;
   Point points[3];
 

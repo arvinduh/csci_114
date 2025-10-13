@@ -1,6 +1,7 @@
 // Technically not best practice, but I like pragma once for header guards
 // over macros like #ifndef SHAPES_H
 #pragma once
+#include <cstdint>
 #include <vector>
 
 // Personal preference (and best practice) is to avoid "using namespace" in
@@ -23,58 +24,58 @@ struct BoundingBox {
 
 // Base Class ---
 class Shape {
-public:
+ public:
   Shape(Color color);
 
   // Make functions const since they don't modify the object
-  void draw(uint8_t ***image, uint32_t h, uint32_t w) const;
+  void draw(uint8_t*** image, uint32_t h, uint32_t w) const;
 
-protected:
+ protected:
   // Make these pure virtual since they should only be called through draw()
   virtual bool inside(uint32_t x, uint32_t y) const = 0;
   virtual BoundingBox getBoundingBox() const = 0;
 
-private:
+ private:
   // Use underscore suffix for member variables, not m_ prefix
   Color color_;
 };
 
 // Triangle, Rectangle, Circle classes ---
 class Triangle : public Shape {
-public:
+ public:
   Triangle(Point points[3], Color color);
 
-protected:
+ protected:
   bool inside(uint32_t x, uint32_t y) const override;
   BoundingBox getBoundingBox() const override;
 
-private:
+ private:
   Point points_[3];
 };
 
 class Rectangle : public Shape {
-public:
+ public:
   Rectangle(Point ul, Point br, Color color);
 
-protected:
+ protected:
   // The implementation of inside is innacurate, but should be okay since it
   // is protected
   bool inside(uint32_t x, uint32_t y) const override;
   BoundingBox getBoundingBox() const override;
 
-private:
+ private:
   Point ul_, br_;
 };
 
 class Circle : public Shape {
-public:
+ public:
   Circle(Point center, uint32_t radius, Color color);
 
-protected:
+ protected:
   bool inside(uint32_t x, uint32_t y) const override;
   BoundingBox getBoundingBox() const override;
 
-private:
+ private:
   Point center_;
   uint32_t radius_;
 };

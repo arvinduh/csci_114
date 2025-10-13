@@ -5,9 +5,11 @@
 //  Created by Andrew Goodney on 2/9/25.
 //
 
+#include <cmath>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
+#include <limits>
 #include <string>
 #include <unordered_map>
 #include <vector>
@@ -34,7 +36,7 @@ struct Flower {
   double deviations[4]{0.0, 0.0, 0.0, 0.0};
 };
 
-void split(Row &row, std::string_view str, char delimiter = ',') {
+void split(Row& row, std::string_view str, char delimiter = ',') {
   size_t start = 0;
   size_t end = str.find(delimiter);
   int fieldIndex = 0;
@@ -62,7 +64,7 @@ void split(Row &row, std::string_view str, char delimiter = ',') {
   }
 }
 
-int main(int argc, const char *argv[]) {
+int main(int argc, const char* argv[]) {
   if (argc > 2) {
     std::cerr << "Usage: " << argv[0] << " [csv_file_path]" << std::endl;
     return 1;
@@ -93,10 +95,10 @@ int main(int argc, const char *argv[]) {
 
     split(row, line);
 
-    Flower *current = &speciesMap[row.species];
+    Flower* current = &speciesMap[row.species];
     for (int i = 0; i < 4; ++i) {
       current->raw_data[i].push_back(row.data[i]);
-      Statistics &stats = current->flowerStats[i];
+      Statistics& stats = current->flowerStats[i];
       stats.min = std::min(stats.min, row.data[i]);
       stats.max = std::max(stats.max, row.data[i]);
       stats.sum += row.data[i];
@@ -107,7 +109,7 @@ int main(int argc, const char *argv[]) {
   file.close();
 
   // Calculate deviations
-  for (std::pair<const std::string, Flower> &pair : speciesMap) {
+  for (std::pair<const std::string, Flower>& pair : speciesMap) {
     for (int i = 0; i < 4; ++i) {
       double mean = pair.second.flowerStats[i].mean();
       double sumDev = 0.0;
@@ -129,11 +131,11 @@ int main(int argc, const char *argv[]) {
          "| Petal Length          | Petal Width           |\n"
          "---------------------------------------------------------------------"
          "-------------------------------------------------\n";
-  for (const std::pair<const std::string, Flower> &pair : speciesMap) {
-    const Flower &flower = pair.second;
+  for (const std::pair<const std::string, Flower>& pair : speciesMap) {
+    const Flower& flower = pair.second;
     std::cout << "| " << std::left << std::setw(19) << pair.first << "|";
     for (int i = 0; i < 4; ++i) {
-      const Statistics &stats = flower.flowerStats[i];
+      const Statistics& stats = flower.flowerStats[i];
       std::cout << std::fixed << std::setprecision(2) << stats.min << ", "
                 << stats.max << ", " << std::setprecision(2) << stats.mean()
                 << ", " << std::setprecision(2) << flower.deviations[i] << " |";
