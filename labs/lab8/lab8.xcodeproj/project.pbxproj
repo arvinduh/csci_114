@@ -1,0 +1,807 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 73;
+	objects = {
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A0DEF72B2D9A3C62007AADCE /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A0DEF72D2D9A3C62007AADCE /* test */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = test; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A0DEFFEA2D9A3D2E007AADCE /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			additionalCompilerFlagsByRelativePath = {
+				dlib/all/source.cpp = "-DDLIB_NO_GUI_SUPPORT";
+			};
+			membershipExceptions = (
+				dlib/base64/base64_kernel_1.cpp,
+				dlib/bigint/bigint_kernel_1.cpp,
+				dlib/bigint/bigint_kernel_2.cpp,
+				dlib/bit_stream/bit_stream_kernel_1.cpp,
+				dlib/bsp/bsp.cpp,
+				dlib/cmake_utils/test_for_avx/avx_test.cpp,
+				dlib/cmake_utils/test_for_avx/this_file_doesnt_compile.cpp,
+				dlib/cmake_utils/test_for_cpp11/cpp11_test.cpp,
+				dlib/cmake_utils/test_for_libjpeg/libjpeg_test.cpp,
+				dlib/cmake_utils/test_for_libpng/libpng_test.cpp,
+				dlib/cmake_utils/test_for_neon/neon_test.cpp,
+				dlib/cmake_utils/test_for_sse4/sse4_test.cpp,
+				dlib/cmake_utils/test_for_sse4/this_file_doesnt_compile.cpp,
+				dlib/cuda/cpu_dlib.cpp,
+				dlib/cuda/cublas_dlibapi.cpp,
+				dlib/cuda/cuda_data_ptr.cpp,
+				dlib/cuda/cudnn_dlibapi.cpp,
+				dlib/cuda/curand_dlibapi.cpp,
+				dlib/cuda/gpu_data.cpp,
+				dlib/cuda/tensor_tools.cpp,
+				dlib/data_io/cifar.cpp,
+				dlib/data_io/image_dataset_metadata.cpp,
+				dlib/data_io/mnist.cpp,
+				dlib/dir_nav/dir_nav_extensions.cpp,
+				dlib/dir_nav/dir_nav_kernel_1.cpp,
+				dlib/dir_nav/dir_nav_kernel_2.cpp,
+				dlib/entropy_decoder/entropy_decoder_kernel_1.cpp,
+				dlib/entropy_decoder/entropy_decoder_kernel_2.cpp,
+				dlib/entropy_encoder/entropy_encoder_kernel_1.cpp,
+				dlib/entropy_encoder/entropy_encoder_kernel_2.cpp,
+				dlib/external/cblas/cblas_caxpy.c,
+				dlib/external/cblas/cblas_ccopy.c,
+				dlib/external/cblas/cblas_cdotc_sub.c,
+				dlib/external/cblas/cblas_cdotu_sub.c,
+				dlib/external/cblas/cblas_cgbmv.c,
+				dlib/external/cblas/cblas_cgemm.c,
+				dlib/external/cblas/cblas_cgemv.c,
+				dlib/external/cblas/cblas_cgerc.c,
+				dlib/external/cblas/cblas_cgeru.c,
+				dlib/external/cblas/cblas_chbmv.c,
+				dlib/external/cblas/cblas_chemm.c,
+				dlib/external/cblas/cblas_chemv.c,
+				dlib/external/cblas/cblas_cher.c,
+				dlib/external/cblas/cblas_cher2.c,
+				dlib/external/cblas/cblas_cher2k.c,
+				dlib/external/cblas/cblas_cherk.c,
+				dlib/external/cblas/cblas_chpmv.c,
+				dlib/external/cblas/cblas_chpr.c,
+				dlib/external/cblas/cblas_chpr2.c,
+				dlib/external/cblas/cblas_cscal.c,
+				dlib/external/cblas/cblas_csscal.c,
+				dlib/external/cblas/cblas_cswap.c,
+				dlib/external/cblas/cblas_csymm.c,
+				dlib/external/cblas/cblas_csyr2k.c,
+				dlib/external/cblas/cblas_csyrk.c,
+				dlib/external/cblas/cblas_ctbmv.c,
+				dlib/external/cblas/cblas_ctbsv.c,
+				dlib/external/cblas/cblas_ctpmv.c,
+				dlib/external/cblas/cblas_ctpsv.c,
+				dlib/external/cblas/cblas_ctrmm.c,
+				dlib/external/cblas/cblas_ctrmv.c,
+				dlib/external/cblas/cblas_ctrsm.c,
+				dlib/external/cblas/cblas_ctrsv.c,
+				dlib/external/cblas/cblas_dasum.c,
+				dlib/external/cblas/cblas_daxpy.c,
+				dlib/external/cblas/cblas_dcopy.c,
+				dlib/external/cblas/cblas_ddot.c,
+				dlib/external/cblas/cblas_dgbmv.c,
+				dlib/external/cblas/cblas_dgemm.c,
+				dlib/external/cblas/cblas_dgemv.c,
+				dlib/external/cblas/cblas_dger.c,
+				dlib/external/cblas/cblas_dnrm2.c,
+				dlib/external/cblas/cblas_drot.c,
+				dlib/external/cblas/cblas_drotg.c,
+				dlib/external/cblas/cblas_drotm.c,
+				dlib/external/cblas/cblas_drotmg.c,
+				dlib/external/cblas/cblas_dsbmv.c,
+				dlib/external/cblas/cblas_dscal.c,
+				dlib/external/cblas/cblas_dsdot.c,
+				dlib/external/cblas/cblas_dspmv.c,
+				dlib/external/cblas/cblas_dspr.c,
+				dlib/external/cblas/cblas_dspr2.c,
+				dlib/external/cblas/cblas_dswap.c,
+				dlib/external/cblas/cblas_dsymm.c,
+				dlib/external/cblas/cblas_dsymv.c,
+				dlib/external/cblas/cblas_dsyr.c,
+				dlib/external/cblas/cblas_dsyr2.c,
+				dlib/external/cblas/cblas_dsyr2k.c,
+				dlib/external/cblas/cblas_dsyrk.c,
+				dlib/external/cblas/cblas_dtbmv.c,
+				dlib/external/cblas/cblas_dtbsv.c,
+				dlib/external/cblas/cblas_dtpmv.c,
+				dlib/external/cblas/cblas_dtpsv.c,
+				dlib/external/cblas/cblas_dtrmm.c,
+				dlib/external/cblas/cblas_dtrmv.c,
+				dlib/external/cblas/cblas_dtrsm.c,
+				dlib/external/cblas/cblas_dtrsv.c,
+				dlib/external/cblas/cblas_dzasum.c,
+				dlib/external/cblas/cblas_dznrm2.c,
+				dlib/external/cblas/cblas_icamax.c,
+				dlib/external/cblas/cblas_idamax.c,
+				dlib/external/cblas/cblas_isamax.c,
+				dlib/external/cblas/cblas_izamax.c,
+				dlib/external/cblas/cblas_sasum.c,
+				dlib/external/cblas/cblas_saxpy.c,
+				dlib/external/cblas/cblas_scasum.c,
+				dlib/external/cblas/cblas_scnrm2.c,
+				dlib/external/cblas/cblas_scopy.c,
+				dlib/external/cblas/cblas_sdot.c,
+				dlib/external/cblas/cblas_sdsdot.c,
+				dlib/external/cblas/cblas_sgbmv.c,
+				dlib/external/cblas/cblas_sgemm.c,
+				dlib/external/cblas/cblas_sgemv.c,
+				dlib/external/cblas/cblas_sger.c,
+				dlib/external/cblas/cblas_snrm2.c,
+				dlib/external/cblas/cblas_srot.c,
+				dlib/external/cblas/cblas_srotg.c,
+				dlib/external/cblas/cblas_srotm.c,
+				dlib/external/cblas/cblas_srotmg.c,
+				dlib/external/cblas/cblas_ssbmv.c,
+				dlib/external/cblas/cblas_sscal.c,
+				dlib/external/cblas/cblas_sspmv.c,
+				dlib/external/cblas/cblas_sspr.c,
+				dlib/external/cblas/cblas_sspr2.c,
+				dlib/external/cblas/cblas_sswap.c,
+				dlib/external/cblas/cblas_ssymm.c,
+				dlib/external/cblas/cblas_ssymv.c,
+				dlib/external/cblas/cblas_ssyr.c,
+				dlib/external/cblas/cblas_ssyr2.c,
+				dlib/external/cblas/cblas_ssyr2k.c,
+				dlib/external/cblas/cblas_ssyrk.c,
+				dlib/external/cblas/cblas_stbmv.c,
+				dlib/external/cblas/cblas_stbsv.c,
+				dlib/external/cblas/cblas_stpmv.c,
+				dlib/external/cblas/cblas_stpsv.c,
+				dlib/external/cblas/cblas_strmm.c,
+				dlib/external/cblas/cblas_strmv.c,
+				dlib/external/cblas/cblas_strsm.c,
+				dlib/external/cblas/cblas_strsv.c,
+				dlib/external/cblas/cblas_xerbla.c,
+				dlib/external/cblas/cblas_zaxpy.c,
+				dlib/external/cblas/cblas_zcopy.c,
+				dlib/external/cblas/cblas_zdotc_sub.c,
+				dlib/external/cblas/cblas_zdotu_sub.c,
+				dlib/external/cblas/cblas_zdscal.c,
+				dlib/external/cblas/cblas_zgbmv.c,
+				dlib/external/cblas/cblas_zgemm.c,
+				dlib/external/cblas/cblas_zgemv.c,
+				dlib/external/cblas/cblas_zgerc.c,
+				dlib/external/cblas/cblas_zgeru.c,
+				dlib/external/cblas/cblas_zhbmv.c,
+				dlib/external/cblas/cblas_zhemm.c,
+				dlib/external/cblas/cblas_zhemv.c,
+				dlib/external/cblas/cblas_zher.c,
+				dlib/external/cblas/cblas_zher2.c,
+				dlib/external/cblas/cblas_zher2k.c,
+				dlib/external/cblas/cblas_zherk.c,
+				dlib/external/cblas/cblas_zhpmv.c,
+				dlib/external/cblas/cblas_zhpr.c,
+				dlib/external/cblas/cblas_zhpr2.c,
+				dlib/external/cblas/cblas_zscal.c,
+				dlib/external/cblas/cblas_zswap.c,
+				dlib/external/cblas/cblas_zsymm.c,
+				dlib/external/cblas/cblas_zsyr2k.c,
+				dlib/external/cblas/cblas_zsyrk.c,
+				dlib/external/cblas/cblas_ztbmv.c,
+				dlib/external/cblas/cblas_ztbsv.c,
+				dlib/external/cblas/cblas_ztpmv.c,
+				dlib/external/cblas/cblas_ztpsv.c,
+				dlib/external/cblas/cblas_ztrmm.c,
+				dlib/external/cblas/cblas_ztrmv.c,
+				dlib/external/cblas/cblas_ztrsm.c,
+				dlib/external/cblas/cblas_ztrsv.c,
+				dlib/external/cblas/cdotcsub.f,
+				dlib/external/cblas/cdotusub.f,
+				dlib/external/cblas/dasumsub.f,
+				dlib/external/cblas/ddotsub.f,
+				dlib/external/cblas/dnrm2sub.f,
+				dlib/external/cblas/dsdotsub.f,
+				dlib/external/cblas/dzasumsub.f,
+				dlib/external/cblas/dznrm2sub.f,
+				dlib/external/cblas/icamaxsub.f,
+				dlib/external/cblas/idamaxsub.f,
+				dlib/external/cblas/isamaxsub.f,
+				dlib/external/cblas/izamaxsub.f,
+				dlib/external/cblas/sasumsub.f,
+				dlib/external/cblas/scasumsub.f,
+				dlib/external/cblas/scnrm2sub.f,
+				dlib/external/cblas/sdotsub.f,
+				dlib/external/cblas/sdsdotsub.f,
+				dlib/external/cblas/snrm2sub.f,
+				dlib/external/cblas/zdotcsub.f,
+				dlib/external/cblas/zdotusub.f,
+				dlib/external/libjpeg/jaricom.c,
+				dlib/external/libjpeg/jcapimin.c,
+				dlib/external/libjpeg/jcapistd.c,
+				dlib/external/libjpeg/jcarith.c,
+				dlib/external/libjpeg/jccoefct.c,
+				dlib/external/libjpeg/jccolor.c,
+				dlib/external/libjpeg/jcdctmgr.c,
+				dlib/external/libjpeg/jchuff.c,
+				dlib/external/libjpeg/jcinit.c,
+				dlib/external/libjpeg/jcmainct.c,
+				dlib/external/libjpeg/jcmarker.c,
+				dlib/external/libjpeg/jcmaster.c,
+				dlib/external/libjpeg/jcomapi.c,
+				dlib/external/libjpeg/jcparam.c,
+				dlib/external/libjpeg/jcprepct.c,
+				dlib/external/libjpeg/jcsample.c,
+				dlib/external/libjpeg/jctrans.c,
+				dlib/external/libjpeg/jdapimin.c,
+				dlib/external/libjpeg/jdapistd.c,
+				dlib/external/libjpeg/jdarith.c,
+				dlib/external/libjpeg/jdatadst.c,
+				dlib/external/libjpeg/jdatasrc.c,
+				dlib/external/libjpeg/jdcoefct.c,
+				dlib/external/libjpeg/jdcolor.c,
+				dlib/external/libjpeg/jddctmgr.c,
+				dlib/external/libjpeg/jdhuff.c,
+				dlib/external/libjpeg/jdinput.c,
+				dlib/external/libjpeg/jdmainct.c,
+				dlib/external/libjpeg/jdmarker.c,
+				dlib/external/libjpeg/jdmaster.c,
+				dlib/external/libjpeg/jdmerge.c,
+				dlib/external/libjpeg/jdpostct.c,
+				dlib/external/libjpeg/jdsample.c,
+				dlib/external/libjpeg/jdtrans.c,
+				dlib/external/libjpeg/jerror.c,
+				dlib/external/libjpeg/jfdctflt.c,
+				dlib/external/libjpeg/jfdctfst.c,
+				dlib/external/libjpeg/jfdctint.c,
+				dlib/external/libjpeg/jidctflt.c,
+				dlib/external/libjpeg/jidctfst.c,
+				dlib/external/libjpeg/jidctint.c,
+				dlib/external/libjpeg/jmemansi.c,
+				dlib/external/libjpeg/jmemmgr.c,
+				dlib/external/libjpeg/jmemname.c,
+				dlib/external/libjpeg/jmemnobs.c,
+				dlib/external/libjpeg/jpegtran.c,
+				dlib/external/libjpeg/jquant1.c,
+				dlib/external/libjpeg/jquant2.c,
+				dlib/external/libjpeg/jutils.c,
+				dlib/external/libjpeg/rdbmp.c,
+				dlib/external/libjpeg/rdcolmap.c,
+				dlib/external/libjpeg/rdgif.c,
+				dlib/external/libjpeg/rdjpgcom.c,
+				dlib/external/libjpeg/rdppm.c,
+				dlib/external/libjpeg/rdrle.c,
+				dlib/external/libjpeg/rdswitch.c,
+				dlib/external/libjpeg/rdtarga.c,
+				dlib/external/libjpeg/transupp.c,
+				dlib/external/libjpeg/wrbmp.c,
+				dlib/external/libjpeg/wrgif.c,
+				dlib/external/libjpeg/wrjpgcom.c,
+				dlib/external/libjpeg/wrppm.c,
+				dlib/external/libjpeg/wrrle.c,
+				dlib/external/libjpeg/wrtarga.c,
+				dlib/external/libpng/arm/arm_init.c,
+				dlib/external/libpng/arm/filter_neon_intrinsics.c,
+				dlib/external/libpng/arm/filter_neon.S,
+				dlib/external/libpng/arm/palette_neon_intrinsics.c,
+				dlib/external/libpng/png.c,
+				dlib/external/libpng/pngerror.c,
+				dlib/external/libpng/pngget.c,
+				dlib/external/libpng/pngmem.c,
+				dlib/external/libpng/pngpread.c,
+				dlib/external/libpng/pngread.c,
+				dlib/external/libpng/pngrio.c,
+				dlib/external/libpng/pngrtran.c,
+				dlib/external/libpng/pngrutil.c,
+				dlib/external/libpng/pngset.c,
+				dlib/external/libpng/pngtrans.c,
+				dlib/external/libpng/pngwio.c,
+				dlib/external/libpng/pngwrite.c,
+				dlib/external/libpng/pngwtran.c,
+				dlib/external/libpng/pngwutil.c,
+				dlib/external/zlib/adler32.c,
+				dlib/external/zlib/compress.c,
+				dlib/external/zlib/crc32.c,
+				dlib/external/zlib/deflate.c,
+				dlib/external/zlib/gzclose.c,
+				dlib/external/zlib/gzlib.c,
+				dlib/external/zlib/gzread.c,
+				dlib/external/zlib/gzwrite.c,
+				dlib/external/zlib/infback.c,
+				dlib/external/zlib/inffast.c,
+				dlib/external/zlib/inflate.c,
+				dlib/external/zlib/inftrees.c,
+				dlib/external/zlib/trees.c,
+				dlib/external/zlib/uncompr.c,
+				dlib/external/zlib/zutil.c,
+				dlib/filtering/kalman_filter.cpp,
+				dlib/global_optimization/global_function_search.cpp,
+				dlib/gui_core/gui_core_kernel_1.cpp,
+				dlib/gui_core/gui_core_kernel_2.cpp,
+				dlib/gui_widgets/base_widgets.cpp,
+				dlib/gui_widgets/canvas_drawing.cpp,
+				dlib/gui_widgets/drawable.cpp,
+				dlib/gui_widgets/fonts.cpp,
+				dlib/gui_widgets/style.cpp,
+				dlib/gui_widgets/widgets.cpp,
+				dlib/http_client/http_client.cpp,
+				dlib/image_loader/jpeg_loader.cpp,
+				dlib/image_loader/png_loader.cpp,
+				dlib/image_loader/webp_loader.cpp,
+				dlib/image_saver/save_jpeg.cpp,
+				dlib/image_saver/save_png.cpp,
+				dlib/image_saver/save_webp.cpp,
+				dlib/java/swig_test.java,
+				dlib/linker/linker_kernel_1.cpp,
+				dlib/logger/extra_logger_headers.cpp,
+				dlib/logger/logger_config_file.cpp,
+				dlib/logger/logger_kernel_1.cpp,
+				dlib/matlab/example_mex_callback.cpp,
+				dlib/matlab/example_mex_class.cpp,
+				dlib/matlab/example_mex_function.cpp,
+				dlib/matlab/example_mex_struct.cpp,
+				dlib/matlab/example.m,
+				dlib/matlab/mex_wrapper.cpp,
+				dlib/matlab/subprocess_stream.cpp,
+				dlib/md5/md5_kernel_1.cpp,
+				dlib/misc_api/misc_api_kernel_1.cpp,
+				dlib/misc_api/misc_api_kernel_2.cpp,
+				dlib/server/server_http.cpp,
+				dlib/server/server_iostream.cpp,
+				dlib/server/server_kernel.cpp,
+				dlib/sockets/sockets_extensions.cpp,
+				dlib/sockets/sockets_kernel_1.cpp,
+				dlib/sockets/sockets_kernel_2.cpp,
+				dlib/sockstreambuf/sockstreambuf_unbuffered.cpp,
+				dlib/sockstreambuf/sockstreambuf.cpp,
+				dlib/stack_trace.cpp,
+				dlib/svm/auto.cpp,
+				dlib/test_for_odr_violations.cpp,
+				dlib/test/active_learning.cpp,
+				dlib/test/any_function.cpp,
+				dlib/test/any.cpp,
+				dlib/test/array.cpp,
+				dlib/test/array2d.cpp,
+				dlib/test/assignment_learning.cpp,
+				dlib/test/base64.cpp,
+				dlib/test/bayes_nets.cpp,
+				dlib/test/bigint.cpp,
+				dlib/test/binary_search_tree_kernel_1a.cpp,
+				dlib/test/binary_search_tree_kernel_2a.cpp,
+				dlib/test/binary_search_tree_mm1.cpp,
+				dlib/test/binary_search_tree_mm2.cpp,
+				dlib/test/blas_bindings/blas_bindings_dot.cpp,
+				dlib/test/blas_bindings/blas_bindings_gemm.cpp,
+				dlib/test/blas_bindings/blas_bindings_gemv.cpp,
+				dlib/test/blas_bindings/blas_bindings_ger.cpp,
+				dlib/test/blas_bindings/blas_bindings_scal_axpy.cpp,
+				dlib/test/blas_bindings/vector.cpp,
+				dlib/test/bridge.cpp,
+				dlib/test/bsp.cpp,
+				dlib/test/byte_orderer.cpp,
+				dlib/test/cca.cpp,
+				dlib/test/clustering.cpp,
+				dlib/test/cmd_line_parser_wchar_t.cpp,
+				dlib/test/cmd_line_parser.cpp,
+				dlib/test/compress_stream.cpp,
+				dlib/test/conditioning_class_c.cpp,
+				dlib/test/conditioning_class.cpp,
+				dlib/test/config_reader.cpp,
+				dlib/test/correlation_tracker.cpp,
+				dlib/test/crc32.cpp,
+				dlib/test/create_iris_datafile.cpp,
+				dlib/test/cublas.cpp,
+				dlib/test/data_io.cpp,
+				dlib/test/directed_graph.cpp,
+				dlib/test/discriminant_pca.cpp,
+				dlib/test/disjoint_subsets_sized.cpp,
+				dlib/test/disjoint_subsets.cpp,
+				dlib/test/dnn.cpp,
+				dlib/test/ekm_and_lisf.cpp,
+				dlib/test/elastic_net.cpp,
+				dlib/test/empirical_kernel_map.cpp,
+				dlib/test/entropy_coder.cpp,
+				dlib/test/entropy_encoder_model.cpp,
+				dlib/test/example_args.cpp,
+				dlib/test/example.cpp,
+				dlib/test/face.cpp,
+				dlib/test/fft.cpp,
+				dlib/test/fhog.cpp,
+				dlib/test/filtering.cpp,
+				dlib/test/find_max_factor_graph_nmplp.cpp,
+				dlib/test/find_max_factor_graph_viterbi.cpp,
+				dlib/test/find_optimal_parameters.cpp,
+				dlib/test/geometry.cpp,
+				dlib/test/global_optimization.cpp,
+				dlib/test/graph_cuts.cpp,
+				dlib/test/graph_labeler.cpp,
+				dlib/test/graph.cpp,
+				dlib/test/gui/main.cpp,
+				dlib/test/hash_map.cpp,
+				dlib/test/hash_set.cpp,
+				dlib/test/hash_table.cpp,
+				dlib/test/hash.cpp,
+				dlib/test/hog_image.cpp,
+				dlib/test/image.cpp,
+				dlib/test/invoke.cpp,
+				dlib/test/iosockstream.cpp,
+				dlib/test/is_same_object.cpp,
+				dlib/test/isotonic_regression.cpp,
+				dlib/test/kcentroid.cpp,
+				dlib/test/kernel_matrix.cpp,
+				dlib/test/kmeans.cpp,
+				dlib/test/learning_to_track.cpp,
+				dlib/test/least_squares.cpp,
+				dlib/test/linear_manifold_regularizer.cpp,
+				dlib/test/lspi.cpp,
+				dlib/test/lz77_buffer.cpp,
+				dlib/test/main.cpp,
+				dlib/test/makefile,
+				dlib/test/map.cpp,
+				dlib/test/matrix_chol.cpp,
+				dlib/test/matrix_eig.cpp,
+				dlib/test/matrix_lu.cpp,
+				dlib/test/matrix_qr.cpp,
+				dlib/test/matrix.cpp,
+				dlib/test/matrix2.cpp,
+				dlib/test/matrix3.cpp,
+				dlib/test/matrix4.cpp,
+				dlib/test/max_cost_assignment.cpp,
+				dlib/test/max_sum_submatrix.cpp,
+				dlib/test/md5.cpp,
+				dlib/test/member_function_pointer.cpp,
+				dlib/test/metaprogramming.cpp,
+				dlib/test/mpc.cpp,
+				dlib/test/multithreaded_object.cpp,
+				dlib/test/numerical_integration.cpp,
+				dlib/test/object_detector.cpp,
+				dlib/test/oca.cpp,
+				dlib/test/one_vs_all_trainer.cpp,
+				dlib/test/one_vs_one_trainer.cpp,
+				dlib/test/opt_qp_solver.cpp,
+				dlib/test/optimization_test_functions.cpp,
+				dlib/test/optimization.cpp,
+				dlib/test/parallel_for.cpp,
+				dlib/test/parse.cpp,
+				dlib/test/pipe.cpp,
+				dlib/test/pixel.cpp,
+				dlib/test/probabilistic.cpp,
+				dlib/test/pyramid_down.cpp,
+				dlib/test/queue.cpp,
+				dlib/test/rand.cpp,
+				dlib/test/random_forest.cpp,
+				dlib/test/ranking.cpp,
+				dlib/test/read_write_mutex.cpp,
+				dlib/test/reference_counter.cpp,
+				dlib/test/rls.cpp,
+				dlib/test/sammon.cpp,
+				dlib/test/scan_image.cpp,
+				dlib/test/sequence_labeler.cpp,
+				dlib/test/sequence_segmenter.cpp,
+				dlib/test/sequence.cpp,
+				dlib/test/serialize.cpp,
+				dlib/test/set.cpp,
+				dlib/test/sldf.cpp,
+				dlib/test/sliding_buffer.cpp,
+				dlib/test/smart_pointers.cpp,
+				dlib/test/sockets.cpp,
+				dlib/test/sockets2.cpp,
+				dlib/test/sockstreambuf.cpp,
+				dlib/test/sparse_vector.cpp,
+				dlib/test/stack.cpp,
+				dlib/test/static_map.cpp,
+				dlib/test/static_set.cpp,
+				dlib/test/statistics.cpp,
+				dlib/test/std_vector_c.cpp,
+				dlib/test/string.cpp,
+				dlib/test/svm_c_linear_dcd.cpp,
+				dlib/test/svm_c_linear.cpp,
+				dlib/test/svm_multiclass_linear.cpp,
+				dlib/test/svm_struct.cpp,
+				dlib/test/svm.cpp,
+				dlib/test/svr_linear_trainer.cpp,
+				dlib/test/symmetric_matrix_cache.cpp,
+				dlib/test/tester.cpp,
+				dlib/test/thread_pool.cpp,
+				dlib/test/threads.cpp,
+				dlib/test/timer.cpp,
+				dlib/test/tokenizer.cpp,
+				dlib/test/trust_region.cpp,
+				dlib/test/tuple.cpp,
+				dlib/test/type_safe_union.cpp,
+				dlib/test/vectorstream.cpp,
+				dlib/threads/async.cpp,
+				dlib/threads/multithreaded_object_extension.cpp,
+				dlib/threads/thread_pool_extension.cpp,
+				dlib/threads/threaded_object_extension.cpp,
+				dlib/threads/threads_kernel_1.cpp,
+				dlib/threads/threads_kernel_2.cpp,
+				dlib/threads/threads_kernel_shared.cpp,
+				dlib/timer/timer.cpp,
+				dlib/tokenizer/tokenizer_kernel_1.cpp,
+				dlib/unicode/unicode.cpp,
+			);
+			target = A0DEF72C2D9A3C62007AADCE /* test */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		A08E99692DA0512E00129D15 /* PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = A0DEF72B2D9A3C62007AADCE /* CopyFiles */;
+			membershipExceptions = (
+				iris.tsv,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A0DEF72F2D9A3C62007AADCE /* code */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A0DEFFEA2D9A3D2E007AADCE /* PBXFileSystemSynchronizedBuildFileExceptionSet */, A08E99692DA0512E00129D15 /* PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = code; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A0DEF72A2D9A3C62007AADCE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A0DEF7242D9A3C62007AADCE = {
+			isa = PBXGroup;
+			children = (
+				A0DEF72F2D9A3C62007AADCE /* code */,
+				A0DEF72E2D9A3C62007AADCE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A0DEF72E2D9A3C62007AADCE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A0DEF72D2D9A3C62007AADCE /* test */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0DEF72C2D9A3C62007AADCE /* test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0DEF7342D9A3C62007AADCE /* Build configuration list for PBXNativeTarget "test" */;
+			buildPhases = (
+				A0DEF7292D9A3C62007AADCE /* Sources */,
+				A0DEF72A2D9A3C62007AADCE /* Frameworks */,
+				A0DEF72B2D9A3C62007AADCE /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A0DEF72F2D9A3C62007AADCE /* code */,
+			);
+			name = test;
+			packageProductDependencies = (
+			);
+			productName = test;
+			productReference = A0DEF72D2D9A3C62007AADCE /* test */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0DEF7252D9A3C62007AADCE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					A0DEF72C2D9A3C62007AADCE = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = A0DEF7282D9A3C62007AADCE /* Build configuration list for PBXProject "lab8" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A0DEF7242D9A3C62007AADCE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 56;
+			productRefGroup = A0DEF72E2D9A3C62007AADCE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0DEF72C2D9A3C62007AADCE /* test */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A0DEF7292D9A3C62007AADCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A0DEF7322D9A3C62007AADCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A0DEF7332D9A3C62007AADCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A0DEF7352D9A3C62007AADCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				EXCLUDED_RECURSIVE_SEARCH_PATH_SUBDIRECTORIES = "*.nib *.lproj *.framework *.gch *.xcode* *.xcassets (*) .DS_Store CVS .svn .git .hg *.pbproj *.pbxproj dlib";
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				"USER_HEADER_SEARCH_PATHS[arch=*]" = $SRCROOT/code/;
+			};
+			name = Debug;
+		};
+		A0DEF7362D9A3C62007AADCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				EXCLUDED_RECURSIVE_SEARCH_PATH_SUBDIRECTORIES = "*.nib *.lproj *.framework *.gch *.xcode* *.xcassets (*) .DS_Store CVS .svn .git .hg *.pbproj *.pbxproj dlib";
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				"USER_HEADER_SEARCH_PATHS[arch=*]" = $SRCROOT/code/;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A0DEF7282D9A3C62007AADCE /* Build configuration list for PBXProject "lab8" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0DEF7322D9A3C62007AADCE /* Debug */,
+				A0DEF7332D9A3C62007AADCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0DEF7342D9A3C62007AADCE /* Build configuration list for PBXNativeTarget "test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0DEF7352D9A3C62007AADCE /* Debug */,
+				A0DEF7362D9A3C62007AADCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A0DEF7252D9A3C62007AADCE /* Project object */;
+}
