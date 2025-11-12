@@ -76,7 +76,7 @@ WordSelector::WordSelector(std::vector<std::string> words,
                            std::string_view hardcoded_word, int seed)
     : words_(std::move(words)),
       selection_words_(std::move(selection_words)),
-      hardcoded_word_(hardcoded_word),
+      hardcoded_word_(utils::ToUpperCase(hardcoded_word)),
       is_hardcoded_(!hardcoded_word.empty()),
       has_selection_list_(!selection_words_.empty()) {
   // Initialize the random number generator

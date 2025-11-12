@@ -226,11 +226,11 @@ ftxui::Table TerminalUI::GetTable() {
 ftxui::Color TerminalUI::GetColor(LetterStatus state) {
   switch (state) {
     case LetterStatus::kCorrect:
-      return ftxui::Color::GreenLight;
+      return ftxui::Color::Green;
     case LetterStatus::kMisplaced:
-      return ftxui::Color::YellowLight;
+      return ftxui::Color::Yellow;
     case LetterStatus::kAbsent:
-      return ftxui::Color::Red;
+      return ftxui::Color::GrayDark;
     default:
       return ftxui::Color::Default;
   }
