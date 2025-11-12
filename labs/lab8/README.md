@@ -4,7 +4,7 @@ In this lab you will practice with using the **dlib** machine learning library. 
 
 #### dlib
 
-The home page for the dlib project can be found here: https://https://dlib.net/ 
+The home page for the dlib project can be found here: https://dlib.net/ 
 
 dlib provides implementations of many algorithms and other functions necessary to experiment with machine learning and other types of scientific computing.
 
