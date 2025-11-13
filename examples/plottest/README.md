@@ -26,7 +26,34 @@ You should now be able to build the Xcode project by selecting Product->Build fr
 
 Check with Prof. Goodney in office hours or after class if this procedure does not work.
 
-Windows/Visual Studio users: stay tuned.
+## matplotplusplus example for Windows and Visual Studio
+
+First, download and install [GNUPlot](https://sourceforge.net/projects/gnuplot/files/gnuplot/6.0.3/)
+
+- Download the `gp603-win64-mingw.exe` installer
+- Run the installer. When it gets to the panel that lets you select the install options, make sure to select the option that installs gnuplot to your PATH environment variable
+
+Next, we need to remove the `vcpkg` program that comes with Visual Studio
+
+- Start Visual Studio. You can open an existing project or start without code
+- From the `Tools` menu, select `Get Tools and Features`
+- When that window opens, on the right-hand side, unselct the check box for `vcpkg`
+- The button at the bottom should now read "Modify", click modify to remove `vcpkg`
+
+Now, verify `vcpkg` is uninstalled
+
+- Open a Windows CMD window or Powershell window and type `vcpkg`. The shell should say something about not being able to find the program.
+  
+Next, we install the stand-alone `vcpkg`
+
+- Use Github Desktop to clone the `vcpkg` repository at https://github.com/microsoft/vcpkg.git
+- Use the option inside Github Desktop to open a CMD Window or Powershell inside the repo
+- In this shell window type `.\bootstrap-vcpkg.bat`
+- Then type `.\vcpkg integrate install`
+- Then finally type `.\vcpkg install matplotplusplus` (this might take awhile to run)
+
+Now you should be able to compile and run the Visual Studio project in this example. If it works, you should get a plot window with a few lines/curves on it.
+
 
 
 
