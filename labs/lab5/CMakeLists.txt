@@ -2,7 +2,8 @@
 
 # Part 1
 set(HEADER_FILES_L5_P1
-	# None for this part
+	src/timer.hpp
+  src/constants.h
 )
 
 set(SOURCE_FILES_L5_P1
@@ -15,7 +16,9 @@ target_link_libraries(lab5_pt1 lab5_part1_lib)
 
 # Part 2
 set(HEADER_FILES_L5_P2
-	# None for this part
+	src/timer.hpp
+  src/constants.h
+  
 )
 
 set(SOURCE_FILES_L5_P2
@@ -28,7 +31,8 @@ target_link_libraries(lab5_pt2 lab5_part2_lib)
 
 # Part 3
 set(HEADER_FILES_L5_P3
-	# None for this part
+	src/timer.hpp
+  src/constants.h
 )
 
 set(SOURCE_FILES_L5_P3
@@ -41,7 +45,8 @@ target_link_libraries(lab5_pt3 lab5_part3_lib)
 
 # Part 4
 set(HEADER_FILES_L5_P4
-	# None for this part
+	src/timer.hpp
+  src/constants.h
 )
 
 set(SOURCE_FILES_L5_P4

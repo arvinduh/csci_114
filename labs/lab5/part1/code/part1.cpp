@@ -1,21 +1,23 @@
-#include <chrono>
+#include <functional>
 #include <iostream>
 #include <vector>
 
-using namespace std;
-
-constexpr int kSize = 2000000;
+#include "../../src/constants.h"
+#include "../../src/timer.hpp"
 
 int main() {
-  for (int i = 1; i < 20; i++) {
-    vector<int> v;
-    v.resize(kSize * i);
-    v.reserve(2 * kSize * i);
-    const auto start = std::chrono::steady_clock::now();
-    v.insert(v.begin(), 42);
-    const auto end = std::chrono::steady_clock::now();
-    const std::chrono::duration<double> diff = end - start;
-    cout << "Inserting at v.begin() for size " << v.size() << " "
-         << diff.count() << endl;
-  }
+  std::vector<int> v;
+
+  std::function<void(int)> setup = [&](int i) {
+    v.clear();
+    v.resize(lab5::kInitialSize * i);
+    v.reserve(2 * lab5::kInitialSize * i);
+  };
+
+  std::function<void(int)> operation = [&](int i) { v.insert(v.begin(), 42); };
+
+  std::function<size_t()> get_size = [&]() { return v.size(); };
+
+  std::cout << "Measuring vector insert-at-begin performance\n";
+  lab5::measureRuntime(lab5::kIterations, setup, operation, get_size);
 }

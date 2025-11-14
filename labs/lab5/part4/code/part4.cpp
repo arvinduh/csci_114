@@ -1,44 +1,37 @@
 #include <algorithm>
-#include <chrono>
+#include <functional>
 #include <iostream>
 #include <random>
 #include <vector>
 
-using namespace std;
+#include "../../src/constants.h"
+#include "../../src/timer.hpp"
 
-random_device r;
+std::random_device r;
 
-void fillrandom(vector<int>& v) {
-  default_random_engine e(r());
+void fillrandom(std::vector<int>& v) {
+  std::default_random_engine e(r());
   for (auto& item : v) {
     item = e();
   }
 }
 
 int main() {
-  int size = 2000000;
-  for (int i = 1; i < 20; i++) {
-    vector<int> v;
+  std::vector<int> v;
 
-    // 1. Resize the vector to size*i
-    v.resize(size * i);
-
-    // 2. Reserve 2*size*i (so we don't resize)
-    v.reserve(2 * size * i);
-
-    // 3. Fill with random values
+  std::function<void(int)> setup = [&](int i) {
+    v.clear();
+    v.resize(lab5::kInitialSize * i);
+    v.reserve(2 * lab5::kInitialSize * i);
     fillrandom(v);
+  };
 
-    // 4. log the start time
-    const auto start = std::chrono::steady_clock::now();
+  std::function<void(int)> operation = [&](int i) {
+    std::sort(v.begin(), v.end());
+  };
 
-    sort(v.begin(), v.end());
+  std::function<size_t()> get_size = [&]() { return v.size(); };
 
-    // 5. log the stop time and calculate the diff
-    const auto end = std::chrono::steady_clock::now();
-    const std::chrono::duration<double> diff = end - start;
-
-    cout << "Sorting vector for size " << v.size() << ": ";
-    cout << diff.count() << endl;
-  }
+  std::cout << "Measuring vector sort performance\n";
+  lab5::measureRuntime(lab5::kIterations, setup, operation, get_size);
 }
