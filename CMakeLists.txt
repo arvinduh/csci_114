@@ -27,6 +27,14 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(abseil-cpp)
 
+# Matplot++ dependency
+FetchContent_Declare(
+  matplotplusplus
+  GIT_REPOSITORY https://github.com/alandefreitas/matplotplusplus.git
+  GIT_TAG        v1.2.2
+)
+FetchContent_MakeAvailable(matplotplusplus)
+
 # Compiler settings ------------------------------------------
 # Turn on any compiler-specific flags
 if (WIN32)
@@ -72,5 +80,18 @@ foreach(ASSIGNMENT_DIR ${ASSIGNMENT_DIRS})
     if(EXISTS "${ASSIGNMENT_DIR}/CMakeLists.txt")
         message(STATUS "Adding assignment subdirectory: ${ASSIGNMENT_NAME}")
         add_subdirectory(${ASSIGNMENT_DIR})
+    endif()
+endforeach()
+
+# Auto-discover and build example subdirectories
+file(GLOB EXAMPLE_DIRS "examples/*")
+
+foreach(EXAMPLE_DIR ${EXAMPLE_DIRS})
+    get_filename_component(EXAMPLE_NAME ${EXAMPLE_DIR} NAME)
+
+    # Check if the example directory has a CMakeLists.txt file
+    if(EXISTS "${EXAMPLE_DIR}/CMakeLists.txt")
+        message(STATUS "Adding example subdirectory: ${EXAMPLE_NAME}")
+        add_subdirectory(${EXAMPLE_DIR})
     endif()
 endforeach()
