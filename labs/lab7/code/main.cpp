@@ -37,7 +37,7 @@ double computeMean(const std::vector<T>& data) {
 int main(int argc, const char* argv[]) {
   // Check for correct number of command-line arguments
   if (argc > 2 || argc < 1) {
-    std::cerr << "Usage: " << argv[0] << " <path-to-csv>\n";
+    std::cerr << "Usage: " << argv[0] << " [data_file_path]\n";
     return 1;
   }
 
