@@ -134,10 +134,6 @@ int main(int argc, const char* argv[]) {
   }
   matplot::barstacked(Y);
 
-  // Get the top 4 insects for legend
-  matplot::legend({sorted_insects[0].first, sorted_insects[1].first,
-                   sorted_insects[2].first, sorted_insects[3].first});
-
   matplot::xlabel("Light Type");
   matplot::ylabel("Number of Insects Attracted");
   matplot::title("Insect Attraction by Light Type (Top 4 Insect Orders)");
