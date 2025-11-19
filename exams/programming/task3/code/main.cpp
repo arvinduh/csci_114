@@ -125,6 +125,8 @@ int main(int argc, const char* argv[]) {
 
   matplot::figure();
   std::vector<std::vector<double>> Y;
+
+  // Build data in normal order (largest to smallest)
   for (const auto& [insect_order, _] : sorted_insects) {
     std::vector<double> y_values;
     for (const std::string& light : light_types) {
@@ -132,7 +134,15 @@ int main(int argc, const char* argv[]) {
     }
     Y.push_back(std::move(y_values));
   }
+
+  // Build legend in reverse order so it matches the visual stacking
+  std::vector<std::string> legend_labels;
+  for (auto it = sorted_insects.rbegin(); it != sorted_insects.rend(); ++it) {
+    legend_labels.push_back(it->first);
+  }
+
   matplot::barstacked(Y);
+  matplot::legend(legend_labels);
 
   matplot::xlabel("Light Type");
   matplot::ylabel("Number of Insects Attracted");
