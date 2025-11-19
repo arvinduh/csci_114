@@ -95,3 +95,16 @@ foreach(EXAMPLE_DIR ${EXAMPLE_DIRS})
         add_subdirectory(${EXAMPLE_DIR})
     endif()
 endforeach()
+
+# Add programming exam tasks
+file(GLOB EXAM_DIRS "exams/*")
+
+foreach(EXAM_DIR ${EXAM_DIRS})
+    get_filename_component(EXAM_NAME ${EXAM_DIR} NAME)
+
+    # Check if the exam directory has a CMakeLists.txt file
+    if(EXISTS "${EXAM_DIR}/CMakeLists.txt")
+        message(STATUS "Adding exam subdirectory: ${EXAM_NAME}")
+        add_subdirectory(${EXAM_DIR})
+    endif()
+endforeach()
